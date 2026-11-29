@@ -328,5 +328,15 @@
     "video_file": "podcast_ep33_20261128_100015.mp4",
     "thumbnail_file": "thumb_ep33_20261128_100015.jpg",
     "platform": "Local"
+  },
+  {
+    "episode": 34,
+    "topic": "Die Kunst des gemeinsamen Atems: So beruhigt ihr Konflikte, bevor sie zu Verletzungen werden",
+    "date": "2026-11-29T10:21:42.052796",
+    "duration_sec": 1563.56,
+    "duration_min": 26.06,
+    "video_file": "podcast_ep34_20261129_100222.mp4",
+    "thumbnail_file": "thumb_ep34_20261129_100222.jpg",
+    "platform": "Local"
   }
 ]
