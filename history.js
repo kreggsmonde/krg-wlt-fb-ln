@@ -339,6 +339,16 @@ const PODCAST_HISTORY = [
     "video_file": "podcast_ep34_20261129_100222.mp4",
     "thumbnail_file": "thumb_ep34_20261129_100222.jpg",
     "platform": "Local"
+  },
+  {
+    "episode": 35,
+    "topic": "Die Kunst des Trostes: So beruhigt Nähe nach harter Kränkung",
+    "date": "2026-11-30T11:39:29.921469",
+    "duration_sec": 1624.21,
+    "duration_min": 27.07,
+    "video_file": "podcast_ep35_20261130_112012.mp4",
+    "thumbnail_file": "thumb_ep35_20261130_112012.jpg",
+    "platform": "Local"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
