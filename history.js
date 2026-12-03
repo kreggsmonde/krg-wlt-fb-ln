@@ -359,6 +359,16 @@ const PODCAST_HISTORY = [
     "video_file": "podcast_ep36_20261201_185639.mp4",
     "thumbnail_file": "thumb_ep36_20261201_185639.jpg",
     "platform": "Local"
+  },
+  {
+    "episode": 37,
+    "topic": "Die Kunst der kleinen Entschuldigung: Wie ihr Vertrauen neu beginnt, bevor es bricht",
+    "date": "2026-12-03T00:41:52.936960",
+    "duration_sec": 1593.61,
+    "duration_min": 26.56,
+    "video_file": "podcast_ep37_20261203_001623.mp4",
+    "thumbnail_file": "thumb_ep37_20261203_001623.jpg",
+    "platform": "Local"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
