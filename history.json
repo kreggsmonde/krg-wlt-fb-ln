@@ -368,5 +368,15 @@
     "video_file": "podcast_ep37_20261203_001623.mp4",
     "thumbnail_file": "thumb_ep37_20261203_001623.jpg",
     "platform": "Local"
+  },
+  {
+    "episode": 38,
+    "topic": "Die Kunst des „Ich vermisse dich“: Sehnsucht sagen, ohne Druck",
+    "date": "2026-12-04T03:17:20.852251",
+    "duration_sec": 1536.52,
+    "duration_min": 25.61,
+    "video_file": "podcast_ep38_20261204_025852.mp4",
+    "thumbnail_file": "thumb_ep38_20261204_025852.jpg",
+    "platform": "Local"
   }
 ]
