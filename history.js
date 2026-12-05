@@ -379,6 +379,16 @@ const PODCAST_HISTORY = [
     "video_file": "podcast_ep38_20261204_025852.mp4",
     "thumbnail_file": "thumb_ep38_20261204_025852.jpg",
     "platform": "Local"
+  },
+  {
+    "episode": 39,
+    "topic": "Wenn Liebe zögert: So bleibt ihr im Fühlen, statt euch zu verlieren",
+    "date": "2026-12-05T10:39:48.395249",
+    "duration_sec": 1595.56,
+    "duration_min": 26.59,
+    "video_file": "podcast_ep39_20261205_102527.mp4",
+    "thumbnail_file": "thumb_ep39_20261205_102527.jpg",
+    "platform": "Local"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
