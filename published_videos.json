@@ -388,5 +388,15 @@
     "video_file": "podcast_ep39_20261205_102527.mp4",
     "thumbnail_file": "thumb_ep39_20261205_102527.jpg",
     "platform": "Local"
+  },
+  {
+    "episode": 40,
+    "topic": "Die Kunst der beruhigenden Wiederholung: Wenn ihr euch immer wieder im Kreis dreht, ohne euch zu verlieren",
+    "date": "2026-12-06T10:29:16.715570",
+    "duration_sec": 1569.44,
+    "duration_min": 26.16,
+    "video_file": "podcast_ep40_20261206_100608.mp4",
+    "thumbnail_file": "thumb_ep40_20261206_100608.jpg",
+    "platform": "Local"
   }
 ]
