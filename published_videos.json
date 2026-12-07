@@ -398,5 +398,15 @@
     "video_file": "podcast_ep40_20261206_100608.mp4",
     "thumbnail_file": "thumb_ep40_20261206_100608.jpg",
     "platform": "Local"
+  },
+  {
+    "episode": 41,
+    "topic": "Die Kunst des liebevollen Abstandhalters: Wenn Routinen Nähe schützen",
+    "date": "2026-12-07T11:29:58.005801",
+    "duration_sec": 1579.31,
+    "duration_min": 26.32,
+    "video_file": "podcast_ep41_20261207_111339.mp4",
+    "thumbnail_file": "thumb_ep41_20261207_111339.jpg",
+    "platform": "Local"
   }
 ]
