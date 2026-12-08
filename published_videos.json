@@ -408,5 +408,15 @@
     "video_file": "podcast_ep41_20261207_111339.mp4",
     "thumbnail_file": "thumb_ep41_20261207_111339.jpg",
     "platform": "Local"
+  },
+  {
+    "episode": 42,
+    "topic": "Die Kunst des Verzeihens, das wirklich verbindet: Von Reue zu Rückkehr",
+    "date": "2026-12-08T13:19:23.115353",
+    "duration_sec": 1656.39,
+    "duration_min": 27.61,
+    "video_file": "podcast_ep42_20261208_125837.mp4",
+    "thumbnail_file": "thumb_ep42_20261208_125837.jpg",
+    "platform": "Local"
   }
 ]
