@@ -418,5 +418,15 @@
     "video_file": "podcast_ep42_20261208_125837.mp4",
     "thumbnail_file": "thumb_ep42_20261208_125837.jpg",
     "platform": "Local"
+  },
+  {
+    "episode": 43,
+    "topic": "Die Kunst, ohne Schuld zu führen: So bleibt ihr im Streit verbunden",
+    "date": "2026-12-09T14:56:38.612837",
+    "duration_sec": 1630.16,
+    "duration_min": 27.17,
+    "video_file": "podcast_ep43_20261209_143156.mp4",
+    "thumbnail_file": "thumb_ep43_20261209_143156.jpg",
+    "platform": "Local"
   }
 ]
