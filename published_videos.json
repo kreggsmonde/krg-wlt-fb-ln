@@ -428,5 +428,15 @@
     "video_file": "podcast_ep43_20261209_143156.mp4",
     "thumbnail_file": "thumb_ep43_20261209_143156.jpg",
     "platform": "Local"
+  },
+  {
+    "episode": 44,
+    "topic": "Die Kunst des „Genug“: Wenn Liebe Grenzen atmen lässt",
+    "date": "2026-12-10T16:57:51.465977",
+    "duration_sec": 1517.05,
+    "duration_min": 25.28,
+    "video_file": "podcast_ep44_20261210_163758.mp4",
+    "thumbnail_file": "thumb_ep44_20261210_163758.jpg",
+    "platform": "Local"
   }
 ]
