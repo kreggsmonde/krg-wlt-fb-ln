@@ -439,6 +439,16 @@ const PODCAST_HISTORY = [
     "video_file": "podcast_ep44_20261210_163758.mp4",
     "thumbnail_file": "thumb_ep44_20261210_163758.jpg",
     "platform": "Local"
+  },
+  {
+    "episode": 45,
+    "topic": "Die Kunst der Nähe in der Stille: Wenn Worte fehlen, aber Liebe bleibt",
+    "date": "2026-12-11T18:20:06.477287",
+    "duration_sec": 1588.95,
+    "duration_min": 26.48,
+    "video_file": "podcast_ep45_20261211_175246.mp4",
+    "thumbnail_file": "thumb_ep45_20261211_175246.jpg",
+    "platform": "Local"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
