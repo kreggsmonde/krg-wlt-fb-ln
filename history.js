@@ -449,6 +449,16 @@ const PODCAST_HISTORY = [
     "video_file": "podcast_ep45_20261211_175246.mp4",
     "thumbnail_file": "thumb_ep45_20261211_175246.jpg",
     "platform": "Local"
+  },
+  {
+    "episode": 46,
+    "topic": "Die Kunst des „Ich sehe dich“: Mit Anerkennung Nähe statt Distanz nähren",
+    "date": "2026-12-12T17:08:30.185553",
+    "duration_sec": 1668.78,
+    "duration_min": 27.81,
+    "video_file": "podcast_ep46_20261212_164322.mp4",
+    "thumbnail_file": "thumb_ep46_20261212_164322.jpg",
+    "platform": "Local"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
