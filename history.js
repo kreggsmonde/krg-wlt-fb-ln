@@ -459,6 +459,16 @@ const PODCAST_HISTORY = [
     "video_file": "podcast_ep46_20261212_164322.mp4",
     "thumbnail_file": "thumb_ep46_20261212_164322.jpg",
     "platform": "Local"
+  },
+  {
+    "episode": 47,
+    "topic": "Die Kunst des „Wir meinen dasselbe“: Missverständnisse heilen, ohne die Liebe zu verbiegen",
+    "date": "2026-12-13T16:08:07.852870",
+    "duration_sec": 1632.2,
+    "duration_min": 27.2,
+    "video_file": "podcast_ep47_20261213_154516.mp4",
+    "thumbnail_file": "thumb_ep47_20261213_154516.jpg",
+    "platform": "Local"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
