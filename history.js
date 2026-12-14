@@ -469,6 +469,16 @@ const PODCAST_HISTORY = [
     "video_file": "podcast_ep47_20261213_154516.mp4",
     "thumbnail_file": "thumb_ep47_20261213_154516.jpg",
     "platform": "Local"
+  },
+  {
+    "episode": 48,
+    "topic": "Die Kunst der emotionalen Entschärfung: Wie ihr Konflikte verkürzt, ohne sie wegzuschieben",
+    "date": "2026-12-14T17:33:15.834703",
+    "duration_sec": 1593.59,
+    "duration_min": 26.56,
+    "video_file": "podcast_ep48_20261214_171701.mp4",
+    "thumbnail_file": "thumb_ep48_20261214_171701.jpg",
+    "platform": "Local"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
