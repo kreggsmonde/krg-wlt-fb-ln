@@ -479,6 +479,16 @@ const PODCAST_HISTORY = [
     "video_file": "podcast_ep48_20261214_171701.mp4",
     "thumbnail_file": "thumb_ep48_20261214_171701.jpg",
     "platform": "Local"
+  },
+  {
+    "episode": 49,
+    "topic": "Die Kunst der Reparatur: Wenn ein Streit den Weg zur Nähe öffnet",
+    "date": "2026-12-15T21:45:40.153369",
+    "duration_sec": 1604.53,
+    "duration_min": 26.74,
+    "video_file": "podcast_ep49_20261215_212551.mp4",
+    "thumbnail_file": "thumb_ep49_20261215_212551.jpg",
+    "platform": "Local"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
