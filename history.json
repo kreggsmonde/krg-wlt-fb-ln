@@ -498,5 +498,15 @@
     "video_file": "podcast_ep50_20261216_131904.mp4",
     "thumbnail_file": "thumb_ep50_20261216_131904.jpg",
     "platform": "Local"
+  },
+  {
+    "episode": 51,
+    "topic": "Die Kunst der verspäteten Entschuldigung: Wenn Einsicht braucht, ohne dass Liebe erlischt",
+    "date": "2026-12-17T08:29:53.069302",
+    "duration_sec": 1552.33,
+    "duration_min": 25.87,
+    "video_file": "podcast_ep51_20261217_081513.mp4",
+    "thumbnail_file": "thumb_ep51_20261217_081513.jpg",
+    "platform": "Local"
   }
 ]
