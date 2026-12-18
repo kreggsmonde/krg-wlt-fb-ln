@@ -509,6 +509,16 @@ const PODCAST_HISTORY = [
     "video_file": "podcast_ep51_20261217_081513.mp4",
     "thumbnail_file": "thumb_ep51_20261217_081513.jpg",
     "platform": "Local"
+  },
+  {
+    "episode": 52,
+    "topic": "Die Kunst der zärtlichen Erwartungslosigkeit: Wie du Liebe nicht „abwartest“, sondern still einlädst",
+    "date": "2026-12-18T08:17:45.878040",
+    "duration_sec": 1485.32,
+    "duration_min": 24.76,
+    "video_file": "podcast_ep52_20261218_075506.mp4",
+    "thumbnail_file": "thumb_ep52_20261218_075506.jpg",
+    "platform": "Local"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
