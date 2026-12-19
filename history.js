@@ -519,6 +519,16 @@ const PODCAST_HISTORY = [
     "video_file": "podcast_ep52_20261218_075506.mp4",
     "thumbnail_file": "thumb_ep52_20261218_075506.jpg",
     "platform": "Local"
+  },
+  {
+    "episode": 53,
+    "topic": "Die Kunst des sicheren Kampfes: Streit führen, ohne die Verbindung zu verlieren",
+    "date": "2026-12-19T08:02:03.291916",
+    "duration_sec": 1585.91,
+    "duration_min": 26.43,
+    "video_file": "podcast_ep53_20261219_073754.mp4",
+    "thumbnail_file": "thumb_ep53_20261219_073754.jpg",
+    "platform": "Local"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
