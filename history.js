@@ -529,6 +529,16 @@ const PODCAST_HISTORY = [
     "video_file": "podcast_ep53_20261219_073754.mp4",
     "thumbnail_file": "thumb_ep53_20261219_073754.jpg",
     "platform": "Local"
+  },
+  {
+    "episode": 54,
+    "topic": "Die Kunst des liebevollen Wiederanknüpfens: Wenn ihr euch aus Versehen verfehlt",
+    "date": "2026-12-20T08:06:11.609873",
+    "duration_sec": 1614.54,
+    "duration_min": 26.91,
+    "video_file": "podcast_ep54_20261220_074725.mp4",
+    "thumbnail_file": "thumb_ep54_20261220_074725.jpg",
+    "platform": "Local"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
