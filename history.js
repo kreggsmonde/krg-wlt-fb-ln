@@ -539,6 +539,16 @@ const PODCAST_HISTORY = [
     "video_file": "podcast_ep54_20261220_074725.mp4",
     "thumbnail_file": "thumb_ep54_20261220_074725.jpg",
     "platform": "Local"
+  },
+  {
+    "episode": 55,
+    "topic": "Die Kunst der zärtlichen Bitte: So bekommst du Nähe, ohne Forderung",
+    "date": "2026-12-21T08:58:08.529326",
+    "duration_sec": 1579.88,
+    "duration_min": 26.33,
+    "video_file": "podcast_ep55_20261221_083835.mp4",
+    "thumbnail_file": "thumb_ep55_20261221_083835.jpg",
+    "platform": "Local"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
