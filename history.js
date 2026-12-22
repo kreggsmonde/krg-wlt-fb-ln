@@ -549,6 +549,16 @@ const PODCAST_HISTORY = [
     "video_file": "podcast_ep55_20261221_083835.mp4",
     "thumbnail_file": "thumb_ep55_20261221_083835.jpg",
     "platform": "Local"
+  },
+  {
+    "episode": 56,
+    "topic": "Die Kunst des sanften Neuanfangs: Wenn Liebe sich wiederfinden muss",
+    "date": "2026-12-22T08:59:02.204763",
+    "duration_sec": 1622.87,
+    "duration_min": 27.05,
+    "video_file": "podcast_ep56_20261222_083916.mp4",
+    "thumbnail_file": "thumb_ep56_20261222_083916.jpg",
+    "platform": "Local"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
