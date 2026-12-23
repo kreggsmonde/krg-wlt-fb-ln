@@ -559,6 +559,16 @@ const PODCAST_HISTORY = [
     "video_file": "podcast_ep56_20261222_083916.mp4",
     "thumbnail_file": "thumb_ep56_20261222_083916.jpg",
     "platform": "Local"
+  },
+  {
+    "episode": 57,
+    "topic": "Die Kunst der zärtlichen Selbstachtung: So bleibst du in Nähe weich, ohne dich klein zu machen",
+    "date": "2026-12-23T08:52:18.606827",
+    "duration_sec": 1521.8,
+    "duration_min": 25.36,
+    "video_file": "podcast_ep57_20261223_083338.mp4",
+    "thumbnail_file": "thumb_ep57_20261223_083338.jpg",
+    "platform": "Local"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
