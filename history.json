@@ -568,5 +568,15 @@
     "video_file": "podcast_ep57_20261223_083338.mp4",
     "thumbnail_file": "thumb_ep57_20261223_083338.jpg",
     "platform": "Local"
+  },
+  {
+    "episode": 58,
+    "topic": "Die Kunst des Liebessatzes: So sagst du „wir“ in dem Moment, in dem es schwer wird",
+    "date": "2026-12-24T08:46:31.979533",
+    "duration_sec": 1559.51,
+    "duration_min": 25.99,
+    "video_file": "podcast_ep58_20261224_083221.mp4",
+    "thumbnail_file": "thumb_ep58_20261224_083221.jpg",
+    "platform": "Local"
   }
 ]
