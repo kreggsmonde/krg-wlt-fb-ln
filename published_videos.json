@@ -578,5 +578,15 @@
     "video_file": "podcast_ep58_20261224_083221.mp4",
     "thumbnail_file": "thumb_ep58_20261224_083221.jpg",
     "platform": "Local"
+  },
+  {
+    "episode": 59,
+    "topic": "Die Kunst der sicheren Sehnsucht: Wie du Nähe begehrst, ohne dich zu verlieren",
+    "date": "2026-12-25T09:07:45.959347",
+    "duration_sec": 1613.58,
+    "duration_min": 26.89,
+    "video_file": "podcast_ep59_20261225_084743.mp4",
+    "thumbnail_file": "thumb_ep59_20261225_084743.jpg",
+    "platform": "Local"
   }
 ]
