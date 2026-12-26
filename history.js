@@ -589,6 +589,16 @@ const PODCAST_HISTORY = [
     "video_file": "podcast_ep59_20261225_084743.mp4",
     "thumbnail_file": "thumb_ep59_20261225_084743.jpg",
     "platform": "Local"
+  },
+  {
+    "episode": 60,
+    "topic": "Die Kunst des Liebes-Kompasses: Wenn ihr euch verfehlt, trotzdem wieder zueinander findet",
+    "date": "2026-12-26T08:44:32.965176",
+    "duration_sec": 1535.6,
+    "duration_min": 25.59,
+    "video_file": "podcast_ep60_20261226_082515.mp4",
+    "thumbnail_file": "thumb_ep60_20261226_082515.jpg",
+    "platform": "Local"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
