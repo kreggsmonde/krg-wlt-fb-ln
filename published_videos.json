@@ -598,5 +598,15 @@
     "video_file": "podcast_ep60_20261226_082515.mp4",
     "thumbnail_file": "thumb_ep60_20261226_082515.jpg",
     "platform": "Local"
+  },
+  {
+    "episode": 61,
+    "topic": "Die Kunst der zärtlichen Verantwortung: So übernimmst du Anteil, ohne dich zu verlieren",
+    "date": "2026-12-27T08:48:25.998760",
+    "duration_sec": 1527.52,
+    "duration_min": 25.46,
+    "video_file": "podcast_ep61_20261227_083018.mp4",
+    "thumbnail_file": "thumb_ep61_20261227_083018.jpg",
+    "platform": "Local"
   }
 ]
