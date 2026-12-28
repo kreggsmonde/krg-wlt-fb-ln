@@ -608,5 +608,15 @@
     "video_file": "podcast_ep61_20261227_083018.mp4",
     "thumbnail_file": "thumb_ep61_20261227_083018.jpg",
     "platform": "Local"
+  },
+  {
+    "episode": 62,
+    "topic": "Die Kunst der zärtlichen Grenzen: Nähe schützen, ohne kalt zu werden",
+    "date": "2026-12-28T09:47:12.407930",
+    "duration_sec": 1558.33,
+    "duration_min": 25.97,
+    "video_file": "podcast_ep62_20261228_093300.mp4",
+    "thumbnail_file": "thumb_ep62_20261228_093300.jpg",
+    "platform": "Local"
   }
 ]
