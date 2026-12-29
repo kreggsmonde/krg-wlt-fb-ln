@@ -619,6 +619,16 @@ const PODCAST_HISTORY = [
     "video_file": "podcast_ep62_20261228_093300.mp4",
     "thumbnail_file": "thumb_ep62_20261228_093300.jpg",
     "platform": "Local"
+  },
+  {
+    "episode": 63,
+    "topic": "Die Kunst der beziehungsfähigen Pausen: Wenn Nähe Raum braucht",
+    "date": "2026-12-29T09:42:17.528609",
+    "duration_sec": 1557.52,
+    "duration_min": 25.96,
+    "video_file": "podcast_ep63_20261229_091801.mp4",
+    "thumbnail_file": "thumb_ep63_20261229_091801.jpg",
+    "platform": "Local"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
