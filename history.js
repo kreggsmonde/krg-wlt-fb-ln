@@ -629,6 +629,16 @@ const PODCAST_HISTORY = [
     "video_file": "podcast_ep63_20261229_091801.mp4",
     "thumbnail_file": "thumb_ep63_20261229_091801.jpg",
     "platform": "Local"
+  },
+  {
+    "episode": 64,
+    "topic": "Die Kunst des Beziehungs-Neustarts: Wenn ihr euch wiederfinden wollt, ohne bei Null zu beginnen",
+    "date": "2026-12-30T09:28:05.606665",
+    "duration_sec": 1615.47,
+    "duration_min": 26.92,
+    "video_file": "podcast_ep64_20261230_090807.mp4",
+    "thumbnail_file": "thumb_ep64_20261230_090807.jpg",
+    "platform": "Local"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
