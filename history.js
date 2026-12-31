@@ -639,6 +639,16 @@ const PODCAST_HISTORY = [
     "video_file": "podcast_ep64_20261230_090807.mp4",
     "thumbnail_file": "thumb_ep64_20261230_090807.jpg",
     "platform": "Local"
+  },
+  {
+    "episode": 65,
+    "topic": "Die Kunst der zärtlichen Klarheit: Wie ihr Wunsch sagt, ohne euch zu verlieren",
+    "date": "2026-12-31T09:26:05.349533",
+    "duration_sec": 1554.9,
+    "duration_min": 25.91,
+    "video_file": "podcast_ep65_20261231_090722.mp4",
+    "thumbnail_file": "thumb_ep65_20261231_090722.jpg",
+    "platform": "Local"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
