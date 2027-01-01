@@ -649,6 +649,16 @@ const PODCAST_HISTORY = [
     "video_file": "podcast_ep65_20261231_090722.mp4",
     "thumbnail_file": "thumb_ep65_20261231_090722.jpg",
     "platform": "Local"
+  },
+  {
+    "episode": 66,
+    "topic": "Die Kunst des sicheren Ankommens: Wie ihr euch wieder findet, bevor ihr euch verliert",
+    "date": "2027-01-01T09:53:17.828872",
+    "duration_sec": 1545.9,
+    "duration_min": 25.76,
+    "video_file": "podcast_ep66_20270101_093036.mp4",
+    "thumbnail_file": "thumb_ep66_20270101_093036.jpg",
+    "platform": "Local"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
