@@ -659,6 +659,16 @@ const PODCAST_HISTORY = [
     "video_file": "podcast_ep66_20270101_093036.mp4",
     "thumbnail_file": "thumb_ep66_20270101_093036.jpg",
     "platform": "Local"
+  },
+  {
+    "episode": 67,
+    "topic": "Die Kunst des liebevollen „Stopp“: Stoppen, bevor Nähe verletzt",
+    "date": "2027-01-02T09:19:30.852854",
+    "duration_sec": 1616.05,
+    "duration_min": 26.93,
+    "video_file": "podcast_ep67_20270102_085524.mp4",
+    "thumbnail_file": "thumb_ep67_20270102_085524.jpg",
+    "platform": "Local"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
